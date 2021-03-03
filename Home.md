@@ -1,5 +1,3 @@
-Some useful CMM2 links:
-
 ## Overclocking
 
  - 26-Jan-2021: [CMM2: Overclock to 504MHz?](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=13398)
