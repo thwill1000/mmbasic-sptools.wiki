@@ -33,3 +33,4 @@
 ## Interesting programs
 
  - 20-Sep-2022: [CMM2: Z80 Simulator Running CP/M 2.2](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15192)
+ - 27-Sep-2022: [CMM2: TSCP Chess](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15223)
