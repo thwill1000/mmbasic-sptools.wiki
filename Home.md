@@ -22,6 +22,11 @@
 
  - 26-Jan-2021: [CMM2: Overclock to 504MHz?](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=13398)
 
+## Sound & Music
+
+ - 17-Oct-2022: [Background Music (a Kind of ASCII ART)](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15261)
+     - also includes code to play QuickBasic and Nokia phone sounds.
+
 ## TUI
 
  - 28-Aug-2017: [Pseudo-Multi-tasker for MMBasic for DOS](http://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=9851)
@@ -34,3 +39,4 @@
 
  - 20-Sep-2022: [CMM2: Z80 Simulator Running CP/M 2.2](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15192)
  - 27-Sep-2022: [CMM2: TSCP Chess](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15223)
+ - 15-Oct-2022: [CMM2 - Dunjonquest - Temple of Apshai - Trs80 Model I](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15259)
