@@ -39,4 +39,6 @@
 
  - 20-Sep-2022: [CMM2: Z80 Simulator Running CP/M 2.2](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15192)
  - 27-Sep-2022: [CMM2: TSCP Chess](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15223)
+ - 10-Oct-2022: [On the Road again](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15245) - PicoMiteVGA racing game proof-of-concept
  - 15-Oct-2022: [CMM2 - Dunjonquest - Temple of Apshai - Trs80 Model I](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15259)
+ - 1-Nov-2022: [Come in and find out](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15293) - PicoMiteVGA 3D maze game proof-of-concept
