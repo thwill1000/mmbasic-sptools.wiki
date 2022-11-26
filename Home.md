@@ -22,10 +22,16 @@
 
  - 26-Jan-2021: [CMM2: Overclock to 504MHz?](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=13398)
 
+## PicoMite
+
+ - 14-Jul-2021: [LCD + Pico combo](https://www.thebackshed.com/forum/ViewTopic.php?TID=13981)
+     - @Mixtel90's PicoMite backpack
+
 ## Sound & Music
 
  - 17-Oct-2022: [Background Music (a Kind of ASCII ART)](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15261)
      - also includes code to play QuickBasic and Nokia phone sounds.
+ - [ABC Notation Music](https://abcnotation.com/search)
 
 ## TUI
 
