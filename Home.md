@@ -1,5 +1,6 @@
 ## Latest firmware
  - [PicoMite(&VGA) 5.07.05RC9](https://geoffg.net/Downloads/picomite/PicoMite_Beta.zip)
+ - [CMM2 5.07.02b8](https://www.thebackshed.com/forum/uploads/matherp/2022-11-23_192959_CMM2.zip)
 
 ## CSUBs
 
