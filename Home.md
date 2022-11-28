@@ -1,3 +1,6 @@
+## Latest firmware
+ - [PicoMite(&VGA) 5.07.05RC9](https://geoffg.net/Downloads/picomite/PicoMite_Beta.zip)
+
 ## CSUBs
 
  - 4-Jul-2020: [CMM2: V5.05.04b3a: CSUBs - not for the faint hearted!!!!](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=12289)
