@@ -55,4 +55,5 @@
  - 1-Nov-2022: [Come in and find out](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15293) - PicoMiteVGA 3D maze game proof-of-concept
  - 15-Nov-2022: [Bubble Universe Demo](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15334]) - Impressive graphics demo
  - 16-Nov-2022: [Pico Raycast](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15337)
+ - 24-Nov-2022: [CMM2: Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15355) and [Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15354)
  - 1-Dec-2022: [MM-Basic Sprite Editor](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15367)
