@@ -1,5 +1,5 @@
 ## Latest firmware
- - [PicoMite(&VGA) 5.07.05RC9](https://geoffg.net/Downloads/picomite/PicoMite_Beta.zip)
+ - [PicoMite(&VGA) 5.07.05RC10](https://geoffg.net/Downloads/picomite/PicoMite_Beta.zip)
  - [CMM2 5.07.02b8](https://www.thebackshed.com/forum/uploads/matherp/2022-11-23_192959_CMM2.zip)
 
 ## CSUBs
@@ -36,6 +36,7 @@
  - 17-Oct-2022: [Background Music (a Kind of ASCII ART)](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15261)
      - also includes code to play QuickBasic and Nokia phone sounds.
  - [ABC Notation Music](https://abcnotation.com/search)
+ - 28-Nov-2022: [PicoMite: driving a passive buzzer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15362)
 
 ## TUI
 
@@ -54,3 +55,4 @@
  - 1-Nov-2022: [Come in and find out](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15293) - PicoMiteVGA 3D maze game proof-of-concept
  - 15-Nov-2022: [Bubble Universe Demo](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15334]) - Impressive graphics demo
  - 16-Nov-2022: [Pico Raycast](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15337)
+ - 1-Dec-2022: [MM-Basic Sprite Editor](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15367)
