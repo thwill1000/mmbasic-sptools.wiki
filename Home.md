@@ -30,6 +30,8 @@
 
  - 14-Jul-2021: [LCD + Pico combo](https://www.thebackshed.com/forum/ViewTopic.php?TID=13981)
      - @Mixtel90's PicoMite backpack
+ - 11-Dec-2022: [PIO explained PICOMITE](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15385)
+     - PIO programming tutorial by @Volhout
 
 ## Sound & Music
 
