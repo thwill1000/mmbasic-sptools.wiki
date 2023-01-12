@@ -1,6 +1,7 @@
 ## Latest firmware
- - [PicoMite(&VGA) 5.07.05RC10](https://geoffg.net/Downloads/picomite/PicoMite_Beta.zip)
- - [CMM2 5.07.02b8](https://www.thebackshed.com/forum/uploads/matherp/2022-11-23_192959_CMM2.zip)
+ - [PicoMite & PicoMiteVGA 5.07.06-release](https://geoffg.net/Downloads/picomite/PicoMite_Firmware.zip)
+ - [CMM2 5.07.02-b8](https://www.thebackshed.com/forum/uploads/matherp/2022-11-23_192959_CMM2.zip)
+ - [MMBasic for Windows 5.07.03-b14](https://www.thebackshed.com/forum/uploads/matherp/2023-01-09_221435_MMBasic.zip)
 
 ## CSUBs
 
@@ -59,3 +60,4 @@
  - 16-Nov-2022: [Pico Raycast](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15337)
  - 24-Nov-2022: [CMM2: Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15355) and [Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15354)
  - 1-Dec-2022: [MM-Basic Sprite Editor](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15367)
+ - 12-Jan-2023: [Game: various *mites: Four Equals Ten](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15451)
