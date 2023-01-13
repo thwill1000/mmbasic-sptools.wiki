@@ -1,7 +1,12 @@
 ## Latest firmware
- - [PicoMite & PicoMiteVGA 5.07.06-release](https://geoffg.net/Downloads/picomite/PicoMite_Firmware.zip)
- - [CMM2 5.07.02-b8](https://www.thebackshed.com/forum/uploads/matherp/2022-11-23_192959_CMM2.zip)
- - [MMBasic for Windows 5.07.03-b14](https://www.thebackshed.com/forum/uploads/matherp/2023-01-09_221435_MMBasic.zip)
+ - PicoMite & PicoMiteVGA
+     - Latest Release: [5.07.06](https://geoffg.net/Downloads/picomite/PicoMite_Firmware.zip)
+     - Latest Beta:
+ - CMM2
+     - Latest Release:
+     - Latest Beta: [5.07.02-b8](https://www.thebackshed.com/forum/uploads/matherp/2022-11-23_192959_CMM2.zip)
+ - MMBasic for Windows
+     - Latest Beta: [5.07.03-b14](https://www.thebackshed.com/forum/uploads/matherp/2023-01-09_221435_MMBasic.zip)
 
 ## CSUBs
 
