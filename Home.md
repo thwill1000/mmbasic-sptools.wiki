@@ -56,6 +56,8 @@
 
 ## Interesting programs
 
+ - 7-Jun-2022: [Recursive Fractals and Turtle Graphics for PicoMite](https://www.thebackshed.com/forum/ViewTopic.php?TID=14897)
+ - 4-Jul-2022: [PicoVaders](https://www.thebackshed.com/forum/ViewTopic.php?TID=14976) - PicoMite Space Invaders clone
  - 20-Sep-2022: [CMM2: Z80 Simulator Running CP/M 2.2](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15192)
  - 27-Sep-2022: [CMM2: TSCP Chess](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15223)
  - 10-Oct-2022: [On the Road again](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15245) - PicoMiteVGA racing game proof-of-concept
