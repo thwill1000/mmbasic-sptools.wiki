@@ -58,13 +58,18 @@
 
  - 7-Jun-2022: [Recursive Fractals and Turtle Graphics for PicoMite](https://www.thebackshed.com/forum/ViewTopic.php?TID=14897)
  - 4-Jul-2022: [PicoVaders](https://www.thebackshed.com/forum/ViewTopic.php?TID=14976) - PicoMite Space Invaders clone
+ - 8-Jul-2022: [CIRCLE - a 2 player game for PicoMiteVGA and NES controllers](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=14990)
  - 20-Sep-2022: [CMM2: Z80 Simulator Running CP/M 2.2](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15192)
  - 27-Sep-2022: [CMM2: TSCP Chess](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15223)
  - 10-Oct-2022: [On the Road again](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15245) - PicoMiteVGA racing game proof-of-concept
  - 15-Oct-2022: [CMM2 - Dunjonquest - Temple of Apshai - Trs80 Model I](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15259)
  - 1-Nov-2022: [Come in and find out](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15293) - PicoMiteVGA 3D maze game proof-of-concept
+ - 4-Aug-2022: [PicoMite VGA: Stellar Battle in the Seven Green Hills Zone](https://www.thebackshed.com/forum/ViewTopic.php?TID=14697&PID=190080)
  - 15-Nov-2022: [Bubble Universe Demo](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15334]) - Impressive graphics demo
  - 16-Nov-2022: [Pico Raycast](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15337)
  - 24-Nov-2022: [CMM2: Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15355) and [Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15354)
  - 1-Dec-2022: [MM-Basic Sprite Editor](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15367)
  - 12-Jan-2023: [Game: various *mites: Four Equals Ten](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15451)
+ - 24-Jan-2023: [Picomite VGA Sokoban](https://www.thebackshed.com/forum/ViewTopic.php?TID=15492&PID=196885)
+ - 27-Jan-2023: [Picomite VGA Logic analyzer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15507)
+ - 3-Feb-2023: [Mario Apple Panic](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15528) - PicoMiteVGA platform game
