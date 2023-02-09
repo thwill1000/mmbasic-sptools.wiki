@@ -39,6 +39,7 @@
  - 11-Dec-2022: [PIO explained PICOMITE](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15385)
      - PIO programming tutorial by @Volhout
  - 29-Jan-2022: [PicoMiteWeb alphas](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15512)
+ - 7-Feb-2022: [PicoMiteWeb firmware for the Pico W - now making real progress](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15541)
 
 ## Sound & Music
 
@@ -74,3 +75,4 @@
  - 24-Jan-2023: [Picomite VGA Sokoban](https://www.thebackshed.com/forum/ViewTopic.php?TID=15492&PID=196885)
  - 27-Jan-2023: [Picomite VGA Logic analyzer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15507)
  - 3-Feb-2023: [Mario Apple Panic](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15528) - PicoMiteVGA platform game
+ - 9-Feb-2023: [MarioRun another small game](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15544) - PicoMiteVGA simple game
