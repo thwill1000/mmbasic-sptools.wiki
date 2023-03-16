@@ -28,6 +28,10 @@
 
  - 23-Feb-2021: [CMM2 + ESP32 FTP server](http://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=13531)
 
+## Fruit of the Shed
+
+ - http://www.fruitoftheshed.com/MMBasic.AllPages.aspx
+
 ## Overclocking
 
  - 26-Jan-2021: [CMM2: Overclock to 504MHz?](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=13398)
