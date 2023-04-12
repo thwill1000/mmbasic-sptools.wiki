@@ -51,6 +51,7 @@
      - also includes code to play QuickBasic and Nokia phone sounds.
  - [ABC Notation Music](https://abcnotation.com/search)
  - 28-Nov-2022: [PicoMite: driving a passive buzzer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15362)
+ - 24-Mar-2023: [PicoMite: driving a small speaker](https://www.thebackshed.com/forum/ViewTopic.php?TID=15748)
 
 ## TUI
 
