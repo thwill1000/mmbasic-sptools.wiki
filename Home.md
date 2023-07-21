@@ -63,6 +63,7 @@
 
 ## Interesting programs
 
+ - 24-Feb-2013: [CMM1: MaxiTrek 3D](https://www.thebackshed.com/forum/ViewTopic.php?TID=5593) - Game
  - 7-Jun-2022: [Recursive Fractals and Turtle Graphics for PicoMite](https://www.thebackshed.com/forum/ViewTopic.php?TID=14897)
  - 4-Jul-2022: [PicoVaders](https://www.thebackshed.com/forum/ViewTopic.php?TID=14976) - PicoMite Space Invaders clone
  - 8-Jul-2022: [CIRCLE - a 2 player game for PicoMiteVGA and NES controllers](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=14990)
