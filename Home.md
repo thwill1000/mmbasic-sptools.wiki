@@ -82,3 +82,4 @@
  - 27-Jan-2023: [Picomite VGA Logic analyzer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15507)
  - 3-Feb-2023: [Mario Apple Panic](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15528) - PicoMiteVGA platform game
  - 9-Feb-2023: [MarioRun another small game](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15544) - PicoMiteVGA simple game
+ - 21-Aug-2023: [PI*Bert Game engine ?](https://www.thebackshed.com/forum/ViewTopic.php?PID=208231#208231) - Incomplete PicoMiteVGA game
