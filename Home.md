@@ -83,3 +83,4 @@
  - 3-Feb-2023: [Mario Apple Panic](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15528) - PicoMiteVGA platform game
  - 9-Feb-2023: [MarioRun another small game](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15544) - PicoMiteVGA simple game
  - 21-Aug-2023: [PI*Bert Game engine ?](https://www.thebackshed.com/forum/ViewTopic.php?PID=208231#208231) - Incomplete PicoMiteVGA game
+ - 23-Aug-2023: [NOMIS game for CMM2](https://www.thebackshed.com/forum/ViewTopic.php?PID=208492#208492) - SIMON game clone
