@@ -85,3 +85,5 @@
  - 21-Aug-2023: [PI*Bert Game engine ?](https://www.thebackshed.com/forum/ViewTopic.php?PID=208231#208231) - Incomplete PicoMiteVGA game
  - 23-Aug-2023: [NOMIS game for CMM2](https://www.thebackshed.com/forum/ViewTopic.php?PID=208492#208492) - SIMON game clone
  - 7-Sep-2023: [Fonts for Mites](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16212) - MMBasic fonts
+ - 14-Sep-2023: [PicoMite PETSCII Robots](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16235)
+ - 28-Nov-2023: [PicoMiteVGA: Simple Sprite Draw](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16456)
