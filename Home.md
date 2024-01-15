@@ -73,10 +73,11 @@
  - 15-Oct-2022: [CMM2 - Dunjonquest - Temple of Apshai - Trs80 Model I](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15259)
  - 1-Nov-2022: [Come in and find out](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15293) - PicoMiteVGA 3D maze game proof-of-concept
  - 4-Aug-2022: [PicoMite VGA: Stellar Battle in the Seven Green Hills Zone](https://www.thebackshed.com/forum/ViewTopic.php?TID=14697&PID=190080)
- - 15-Nov-2022: [Bubble Universe Demo](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15334]) - Impressive graphics demo
+ - 15-Nov-2022: [Bubble Universe Demo](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15334) - Impressive graphics demo
  - 16-Nov-2022: [Pico Raycast](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15337)
  - 24-Nov-2022: [CMM2: Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15355) and [Scrolling Maze](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15354)
  - 1-Dec-2022: [MM-Basic Sprite Editor](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15367)
+ - 6-Jan-2023: [Bubble universe](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15440) - also see 15-Nov-2022
  - 12-Jan-2023: [Game: various *mites: Four Equals Ten](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15451)
  - 24-Jan-2023: [Picomite VGA Sokoban](https://www.thebackshed.com/forum/ViewTopic.php?TID=15492&PID=196885)
  - 27-Jan-2023: [Picomite VGA Logic analyzer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=15507)
@@ -87,3 +88,6 @@
  - 7-Sep-2023: [Fonts for Mites](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16212) - MMBasic fonts
  - 14-Sep-2023: [PicoMite PETSCII Robots](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16235)
  - 28-Nov-2023: [PicoMiteVGA: Simple Sprite Draw](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16456)
+ - 9-Jan-2024: [PicoRocks - A Teaser](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16568) - development of Asteroids for PicoMite by @vegipete
+ - 11-Jan-2024: [Volhout Index](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16577) - index of programs by @Volhout
+ - 13-Jan-2024: [picoflap](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16583) - development of Flappy Bird for PicoMite by @Volhout
