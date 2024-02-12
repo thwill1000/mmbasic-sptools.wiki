@@ -87,7 +87,12 @@
  - 23-Aug-2023: [NOMIS game for CMM2](https://www.thebackshed.com/forum/ViewTopic.php?PID=208492#208492) - SIMON game clone
  - 7-Sep-2023: [Fonts for Mites](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16212) - MMBasic fonts
  - 14-Sep-2023: [PicoMite PETSCII Robots](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16235)
+ - 18-Nov-2023: [MMBasic: Knightmare Game](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16416) - development by @LeoNicolas
  - 28-Nov-2023: [PicoMiteVGA: Simple Sprite Draw](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16456)
  - 9-Jan-2024: [PicoRocks - A Teaser](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16568) - development of Asteroids for PicoMite by @vegipete
  - 11-Jan-2024: [Volhout Index](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16577) - index of programs by @Volhout
  - 13-Jan-2024: [picoflap](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16583) - development of Flappy Bird for PicoMite by @Volhout
+ - 15-Jan-2024: [PicoMiteVGA Alien Syndrome](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16595) - development by @Martin H
+ - 7-Feb-2024: [asciimation](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16673) - by @Martin H
+ - 10-Feb-2024: [PicoMite graphics in PETSCII ROBOTS explained](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16684) - by @Volhout
+ - 12-Feb-2024: [sha-1 mmbasic (PicoMiteVGA)](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16694) - by @homa
