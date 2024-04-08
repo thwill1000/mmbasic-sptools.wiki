@@ -90,6 +90,8 @@
  - 14-Sep-2023: [PicoMite PETSCII Robots](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16235)
  - 18-Nov-2023: [MMBasic: Knightmare Game](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16416) - development by @LeoNicolas
  - 28-Nov-2023: [PicoMiteVGA: Simple Sprite Draw](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16456)
+ - 3-Dec-2023: [A SNES controller modification project](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16473) - by @Mixtel90
+ - 10-Dec-2023: [PicoMiteVGA PETSCII ROBOTS release candidates](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16487) - by @Volhout
  - 9-Jan-2024: [PicoRocks - A Teaser](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16568) - development of Asteroids for PicoMite by @vegipete
  - 11-Jan-2024: [Volhout Index](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16577) - index of programs by @Volhout
  - 13-Jan-2024: [picoflap](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16583) - development of Flappy Bird for PicoMite by @Volhout
@@ -99,3 +101,8 @@
  - 10-Feb-2024: [PicoMite graphics in PETSCII ROBOTS explained](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16684) - by @Volhout
  - 12-Feb-2024: [sha-1 mmbasic (PicoMiteVGA)](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16694) - by @homa
  - 24-Feb-2024: [2048 Game for CMM2](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16723) - game by @William Leue
+ - 17-Mar-2024: [New Game Fort Micromite](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16813) - CMM2 game by @joker
+ - 17-Mar-2024: [PicoGAME 4 - At last!](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16811) - by @Mixtel90
+ - 20-Mar-2024: [Pico Gamer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16821) - by @Geoffg
+ - 6-Apr-2024: [PicoMite Fun with VT100 terminal](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16858) - PicoMite ZX-81 "3D Monster Maze" by @Martin H
+ - 7-Apr-2024: [VegiPete's ChemiChaos for PicoMite](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16861) - game by @Martin H & @Volhout
