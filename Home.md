@@ -106,3 +106,4 @@
  - 20-Mar-2024: [Pico Gamer](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16821) - by @Geoffg
  - 6-Apr-2024: [PicoMite Fun with VT100 terminal](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16858) - PicoMite ZX-81 "3D Monster Maze" by @Martin H
  - 7-Apr-2024: [VegiPete's ChemiChaos for PicoMite](https://www.thebackshed.com/forum/ViewTopic.php?FID=16&TID=16861) - game by @Martin H & @Volhout
+ - 12-May-2024: [TI-83 Calculator Boulder Dash & Lode Runner](https://www.thebackshed.com/forum/ViewTopic.php?TID=16942&P=2#221607) - by @darthvader
