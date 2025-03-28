@@ -4,7 +4,7 @@
      - Latest Beta: [5.07.07-b1](https://geoffg.net/Downloads/picomite/PicoMite_Beta.zip)
  - CMM2
      - Latest Release: [5.07.01](https://geoffg.net/Downloads/Maximite/Colour_Maximite_2_MMBasic.zip)
-     - Latest Beta: [5.07.02-b9](https://geoffg.net/Downloads/Maximite/CMM2_Beta.zip)
+     - Latest Beta: [6.00.00b1](https://www.thebackshed.com/forum/uploads/matherp/2025-03-22_021244_CMM2V1.5.zip)
  - MMBasic for Windows
      - Latest Beta: [5.07.03-b15](https://www.thebackshed.com/forum/uploads/matherp/2023-01-14_015534_MMBasic.zip)
 
