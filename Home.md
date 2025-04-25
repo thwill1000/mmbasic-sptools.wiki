@@ -6,7 +6,7 @@
      - Latest Release: [5.07.01](https://geoffg.net/Downloads/Maximite/Colour_Maximite_2_MMBasic.zip)
      - Latest Beta: [6.00.00-b2](https://www.thebackshed.com/forum/uploads/matherp/2025-04-22_195701_CMM2V6.00.00b2.zip)
  - MMBasic for Windows
-     - Latest Beta: [5.07.03-b15](https://www.thebackshed.com/forum/uploads/matherp/2023-01-14_015534_MMBasic.zip)
+     - Latest Beta: [5.07.03-b24](https://www.thebackshed.com/forum/uploads/matherp/2023-12-24_033644_MMBasic.zip)
 
 ## CSUBs
 
