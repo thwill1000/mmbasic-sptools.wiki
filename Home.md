@@ -7,6 +7,8 @@
      - Latest Beta: [6.00.00-b2](https://www.thebackshed.com/forum/uploads/matherp/2025-04-22_195701_CMM2V6.00.00b2.zip)
  - MMBasic for Windows
      - Latest Beta: [5.07.03-b24](https://www.thebackshed.com/forum/uploads/matherp/2023-12-24_033644_MMBasic.zip)
+     - GitHub: https://github.com/UKTailwind/MMB4W
+     - Manual: https://www.thebackshed.com/forum/uploads/disco4now/2024-08-01_212236_MMB4W_User_Manual_v0.94.pdf
 
 ## CSUBs
 
